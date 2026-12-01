@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+British_Shorthair,0.963,0.8966,0.9286,29,baseline
+Russian_Blue,0.9032,0.9655,0.9333,29,baseline
+saint_bernard,1.0,1.0,1.0,30,baseline
+shiba_inu,1.0,1.0,1.0,27,baseline
+macro,0.9665,0.9655,0.9655,115,baseline
+accuracy,0.9652,0.9652,0.9652,115,baseline
+British_Shorthair,0.963,0.8966,0.9286,29,gradual_aug
+Russian_Blue,0.9032,0.9655,0.9333,29,gradual_aug
+saint_bernard,1.0,1.0,1.0,30,gradual_aug
+shiba_inu,1.0,1.0,1.0,27,gradual_aug
+macro,0.9665,0.9655,0.9655,115,gradual_aug
+accuracy,0.9652,0.9652,0.9652,115,gradual_aug
