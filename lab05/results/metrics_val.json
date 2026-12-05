@@ -1,0 +1,16 @@
+{
+ "variant": 5,
+ "model": "yolo11n.pt",
+ "epochs": 40,
+ "imgsz": 640,
+ "mAP50": 0.995,
+ "mAP50_95": 0.9138,
+ "precision": 0.9807,
+ "recall": 0.9769,
+ "AP50_95_per_class": {
+  "British_Shorthair": 0.9425,
+  "Russian_Blue": 0.967,
+  "saint_bernard": 0.8435,
+  "shiba_inu": 0.9021
+ }
+}
